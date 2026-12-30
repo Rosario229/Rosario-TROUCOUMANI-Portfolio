@@ -1,4 +1,5 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://rosario-portfolio.netlify.app/sitemap.xml
+Sitemap: https://rosario229.github.io/Rosario-TROUCOUMANI-Portfolio/sitemap.xml
